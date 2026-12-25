@@ -3,6 +3,7 @@
 <p align="center"><em>Handwritten Text Generation with Vision Transformers</em></p>
 
 <p align="center">
+  <a href="https://hnam-1765.github.io/WriteViT/"><img alt="Project Page" src="https://img.shields.io/badge/Project%20Page-WriteViT-553285.svg"></a>
   <a href="https://arxiv.org/abs/2505.13235"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2505.13235-b31b1b.svg"></a>
   <a href="https://doi.org/10.1016/j.eswa.2026.133742"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.1016%2Fj.eswa.2026.133742-0077b5.svg"></a>
   <a href="https://colab.research.google.com/drive/15Lswqr-aQwI-fF6yRoGYt-2pxSlC2L-R"><img alt="Open in Colab" src="https://colab.research.google.com/assets/colab-badge.svg"></a>
