@@ -6,6 +6,7 @@
   <a href="https://hnam-1765.github.io/WriteViT/"><img alt="Project Page" src="https://img.shields.io/badge/Project%20Page-WriteViT-553285.svg"></a>
   <a href="https://arxiv.org/abs/2505.13235"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2505.13235-b31b1b.svg"></a>
   <a href="https://doi.org/10.1016/j.eswa.2026.133742"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.1016%2Fj.eswa.2026.133742-0077b5.svg"></a>
+  <a href="https://huggingface.co/spaces/hoainam1706/WriteViT"><img alt="Demo" src="https://img.shields.io/badge/Demo-Hugging%20Face%20Space-ffcc4d?logo=huggingface&amp;logoColor=black"></a>
   <a href="https://colab.research.google.com/drive/15Lswqr-aQwI-fF6yRoGYt-2pxSlC2L-R"><img alt="Open in Colab" src="https://colab.research.google.com/assets/colab-badge.svg"></a>
   <a href="https://huggingface.co/DAIR-Group/WriteViT"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Model%20%26%20Artifacts-ffcc4d?logo=huggingface&amp;logoColor=black"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
@@ -26,7 +27,8 @@ WriteViT is a one-shot handwritten text synthesis framework for learning a write
 ## Resources
 
 - [Paper](https://arxiv.org/abs/2505.13235)
-- [Interactive demo](https://colab.research.google.com/drive/15Lswqr-aQwI-fF6yRoGYt-2pxSlC2L-R)
+- [Online demo](https://huggingface.co/spaces/hoainam1706/WriteViT)
+- [Colab demo](https://colab.research.google.com/drive/15Lswqr-aQwI-fF6yRoGYt-2pxSlC2L-R)
 - [Hugging Face release: model, datasets, checkpoints, and code](https://huggingface.co/DAIR-Group/WriteViT)
 - [Google Drive mirror: datasets and checkpoints](https://drive.google.com/drive/folders/1ZgYS6-6l6fjKY75RJipONBByujIgf-uE?usp=sharing)
 
