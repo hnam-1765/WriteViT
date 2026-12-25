@@ -8,159 +8,169 @@
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="page">
 
-<header class="row intro">
-  <div class="body">
-    <h1>WriteViT: Handwritten Text Generation with Vision Transformer</h1>
-    <p class="authors"><span>Dang Hoai Nam,</span> <span>Huynh Tong Dang Khoa,</span> <span>Vo Nguyen Le Duy</span></p>
-    <p class="affil">University of Information Technology and Vietnam National University, Ho Chi Minh City; RIKEN Center for Advanced Intelligence Project, Tokyo</p>
-    <ul class="links">
-      <li><a href="https://doi.org/10.1016/j.eswa.2026.133742"><span>Paper</span> <b>ESWA 2027</b></a></li>
-      <li><a href="https://arxiv.org/abs/2505.13235"><span>arXiv</span> <b>2505.13235</b></a></li>
-      <li><a href="https://github.com/hnam-1765/WriteViT"><span>GitHub</span> <b>Code</b></a></li>
-      <li><a href="https://huggingface.co/DAIR-Group/WriteViT"><span>Hugging Face</span> <b>Model</b></a></li>
-      <li><a href="https://colab.research.google.com/drive/15Lswqr-aQwI-fF6yRoGYt-2pxSlC2L-R"><span>Colab</span> <b>Demo</b></a></li>
-    </ul>
-  </div>
+<header class="wrap top">
+  <h1><b>WriteViT</b><span class="sr">: </span><span>Handwritten Text Generation with Vision Transformer</span></h1>
+  <p class="authors"><span>Dang Hoai Nam<sup>1,2</sup></span> <span>Huynh Tong Dang Khoa<sup>1,2</sup></span> <span>Vo Nguyen Le Duy<sup>1,2,3</sup></span></p>
+  <p class="affil"><span><sup>1</sup>University of Information Technology</span> <span><sup>2</sup>Vietnam National University, Ho Chi Minh City</span> <span><sup>3</sup>RIKEN Center for Advanced Intelligence Project</span></p>
+  <p class="venue">Expert Systems with Applications, volume 332, 2027</p>
+  <ul class="links">
+    <li><a href="https://doi.org/10.1016/j.eswa.2026.133742"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M3.5 1.75h5.75L12.75 5.25v9h-9.25zM9 2v3.5h3.5M5.75 8.5h4.5M5.75 11h4.5"/></svg>Paper</a></li>
+    <li><a href="https://arxiv.org/abs/2505.13235"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M3.5 1.75h5.75L12.75 5.25v9h-9.25zM9 2v3.5h3.5M5.75 8.5h4.5M5.75 11h4.5"/></svg>arXiv</a></li>
+    <li><a href="https://github.com/hnam-1765/WriteViT"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
+    <li><a href="https://huggingface.co/DAIR-Group/WriteViT"><i aria-hidden="true">🤗</i>Hugging Face</a></li>
+    <li><a href="https://colab.research.google.com/drive/15Lswqr-aQwI-fF6yRoGYt-2pxSlC2L-R"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4 2.2v11.6L13.5 8z"/></svg>Colab demo</a></li>
+  </ul>
 </header>
 
 <main>
 
-<section class="hero" aria-label="Samples">
-  <div class="row">
-    <div class="body"><p class="claim">Give it one handwritten word and it writes new text in the same hand.</p></div>
-  </div>
-
-  <div class="row sample">
-    <p class="label">One real word</p>
-    <div class="body"><img class="hw" style="--h:106" src="img/iam-ref.png" width="419" height="106" alt="Reference handwriting, the word: memories"></div>
-  </div>
-  <div class="row sample">
-    <p class="label ours">WriteViT</p>
-    <div class="body">
-      <div class="line" role="img" aria-label="Generated handwriting: the future is written by hand">
-        <img class="hw" style="--h:85" src="img/iam-w1.png" width="124" height="85" alt="">
-        <img class="hw" style="--h:85" src="img/iam-w2.png" width="242" height="85" alt="">
-        <img class="hw" style="--h:85" src="img/iam-w3.png" width="84" height="85" alt="">
-        <img class="hw" style="--h:85" src="img/iam-w4.png" width="281" height="85" alt="">
-        <img class="hw" style="--h:85" src="img/iam-w5.png" width="87" height="85" alt="">
-        <img class="hw" style="--h:85" src="img/iam-w6.png" width="164" height="85" alt="">
-      </div>
-      <p class="note">Target text: the future is written by hand</p>
-    </div>
-  </div>
-
-  <div class="row sample second">
-    <p class="label">One real word</p>
-    <div class="body"><img class="hw" style="--h:146" src="img/vn-ref.png" width="291" height="146" alt="Reference handwriting, the Vietnamese word: ngày"></div>
-  </div>
-  <div class="row sample">
-    <p class="label ours">WriteViT</p>
-    <div class="body">
-      <div class="line" role="img" aria-label="Generated Vietnamese handwriting: ngày mai trời lại sáng">
-        <img class="hw" style="--h:106" src="img/vn-w1.png" width="207" height="106" alt="">
-        <img class="hw" style="--h:106" src="img/vn-w2.png" width="157" height="106" alt="">
-        <img class="hw" style="--h:106" src="img/vn-w3.png" width="205" height="106" alt="">
-        <img class="hw" style="--h:106" src="img/vn-w4.png" width="155" height="106" alt="">
-        <img class="hw" style="--h:106" src="img/vn-w5.png" width="208" height="106" alt="">
-      </div>
-      <p class="note">Target text: <span lang="vi">ngày mai trời lại sáng</span> (Vietnamese, “tomorrow will be bright again”)</p>
-    </div>
-  </div>
-</section>
-
-<section class="row">
-  <h2>What is new</h2>
-  <div class="body prose">
-    <p>A Vision Transformer reads the writer’s style from a single image. Many earlier methods need several.</p>
-    <p>The generator works at four scales, placing strokes roughly first and refining them after.</p>
-    <p>It handles Vietnamese, with its stacked accents and tone marks. This is among the first studies of Vietnamese handwriting synthesis.</p>
-  </div>
-</section>
-
-<section>
-  <div class="row">
-    <h2>How it works</h2>
-    <div class="body">
-      <p class="prose">The writer identifier W turns one reference word into a style code. The generator G combines that code with the target characters and draws the word. During training, the discriminator D checks that the result looks real and the recognizer R checks that it reads correctly.</p>
-      <figure class="arch">
-        <div class="scroll" tabindex="0" role="region" aria-label="Architecture diagram, scrolls sideways on small screens">
-          <img src="img/architecture.png" width="1752" height="890" alt="WriteViT architecture. A reference word enters the writer identifier W, which passes style features to the generator G together with the target characters. The generated word goes to the discriminator D with an adversarial loss, to the recognizer R with a CTC loss, and back to W with a cross-entropy loss.">
+<section class="wrap teaser" aria-labelledby="t">
+  <h2 id="t">Give it one handwritten word and it writes new text in the same hand</h2>
+  <div class="notes">
+      <figure class="note" style="--k:0.6">
+        <p class="tag">One real word</p>
+        <div class="slip"><img src="img/ref-future.png" width="413" height="100" alt="Real handwriting: memories" style="--w:413"></div>
+        <p class="tag ours">Written by WriteViT</p>
+        <div class="words" role="img" aria-label="Generated handwriting: the future is written by hand">
+          <img src="img/future-1.png" width="122" height="79" alt="" style="--w:122">
+          <img src="img/future-2.png" width="240" height="79" alt="" style="--w:240">
+          <img src="img/future-3.png" width="82" height="79" alt="" style="--w:82">
+          <img src="img/future-4.png" width="279" height="79" alt="" style="--w:279">
+          <img src="img/future-5.png" width="85" height="79" alt="" style="--w:85">
+          <img src="img/future-6.png" width="162" height="79" alt="" style="--w:162">
         </div>
-        <figcaption class="note">Solid arrows show the forward pass, dashed arrows the training signals. <a href="img/architecture.png">Open full size</a></figcaption>
+        <figcaption><span>the future is written by hand</span></figcaption>
       </figure>
-    </div>
+      <figure class="note" style="--k:1.1">
+        <p class="tag">One real word</p>
+        <div class="slip"><img src="img/ref-chan.png" width="65" height="45" alt="Real handwriting: Văn" style="--w:65"></div>
+        <p class="tag ours">Written by WriteViT</p>
+        <div class="words" role="img" aria-label="Generated handwriting: chân thành yêu thương kiên nhẫn nỗ lực">
+          <img src="img/chan-1.png" width="82" height="42" alt="" style="--w:82">
+          <img src="img/chan-2.png" width="100" height="42" alt="" style="--w:100">
+          <img src="img/chan-3.png" width="62" height="42" alt="" style="--w:62">
+          <img src="img/chan-4.png" width="121" height="42" alt="" style="--w:121">
+          <img src="img/chan-5.png" width="72" height="42" alt="" style="--w:72">
+          <img src="img/chan-6.png" width="71" height="42" alt="" style="--w:71">
+          <img src="img/chan-7.png" width="39" height="42" alt="" style="--w:39">
+          <img src="img/chan-8.png" width="55" height="42" alt="" style="--w:55">
+        </div>
+        <figcaption><span lang="vi">chân thành yêu thương kiên nhẫn nỗ lực</span> (Vietnamese)</figcaption>
+      </figure>
+      <figure class="note" style="--k:1.2">
+        <p class="tag">One real word</p>
+        <div class="slip"><img src="img/ref-machine.png" width="124" height="31" alt="Real handwriting: reversed" style="--w:124"></div>
+        <p class="tag ours">Written by WriteViT</p>
+        <div class="words" role="img" aria-label="Generated handwriting: Machine learning is shaping the future of technology">
+          <img src="img/machine-1.png" width="118" height="33" alt="" style="--w:118">
+          <img src="img/machine-2.png" width="136" height="33" alt="" style="--w:136">
+          <img src="img/machine-3.png" width="38" height="33" alt="" style="--w:38">
+          <img src="img/machine-4.png" width="120" height="33" alt="" style="--w:120">
+          <img src="img/machine-5.png" width="53" height="33" alt="" style="--w:53">
+          <img src="img/machine-6.png" width="104" height="33" alt="" style="--w:104">
+          <img src="img/machine-7.png" width="39" height="33" alt="" style="--w:39">
+          <img src="img/machine-8.png" width="166" height="33" alt="" style="--w:166">
+        </div>
+        <figcaption><span>Machine learning is shaping the future of technology</span></figcaption>
+      </figure>
+      <figure class="note" style="--k:1.2">
+        <p class="tag">One real word</p>
+        <div class="slip"><img src="img/ref-bridges.png" width="28" height="29" alt="Real handwriting: to" style="--w:28"></div>
+        <p class="tag ours">Written by WriteViT</p>
+        <div class="words" role="img" aria-label="Generated handwriting: Handwriting synthesis bridges the gap between humans and machines">
+          <img src="img/bridges-1.png" width="179" height="34" alt="" style="--w:179">
+          <img src="img/bridges-2.png" width="149" height="34" alt="" style="--w:149">
+          <img src="img/bridges-3.png" width="116" height="34" alt="" style="--w:116">
+          <img src="img/bridges-4.png" width="52" height="34" alt="" style="--w:52">
+          <img src="img/bridges-5.png" width="53" height="34" alt="" style="--w:53">
+          <img src="img/bridges-6.png" width="117" height="34" alt="" style="--w:117">
+          <img src="img/bridges-7.png" width="101" height="34" alt="" style="--w:101">
+          <img src="img/bridges-8.png" width="53" height="34" alt="" style="--w:53">
+          <img src="img/bridges-9.png" width="133" height="34" alt="" style="--w:133">
+        </div>
+        <figcaption><span>Handwriting synthesis bridges the gap between humans and machines</span></figcaption>
+      </figure>
   </div>
+</section>
 
+<section class="wrap new" aria-label="Contributions">
+  <div><h3>One word is enough</h3><p>A Vision Transformer reads the writer’s style from a single image. Many earlier methods need several.</p></div>
+  <div><h3>From rough to fine</h3><p>The generator works at four scales. It places strokes roughly first, then refines them.</p></div>
+  <div><h3>Works for Vietnamese</h3><p>It handles stacked accents and tone marks, in one of the first studies of Vietnamese handwriting synthesis.</p></div>
+</section>
+
+<section class="wrap">
+  <h2>How it works</h2>
+  <p class="text">The writer identifier W turns one reference word into a style code. The generator G combines that code with the target characters and draws the word. During training, the discriminator D checks that the result looks real and the recognizer R checks that it reads correctly.</p>
+  <figure class="arch">
+    <div class="scroll" tabindex="0" role="region" aria-label="Architecture diagram, scrolls sideways on small screens">
+      <img src="img/architecture.png" width="1752" height="890" alt="WriteViT architecture. A reference word enters the writer identifier W, which passes style features to the generator G together with the target characters. The generated word goes to the discriminator D with an adversarial loss, to the recognizer R with a CTC loss, and back to W with a cross-entropy loss.">
+    </div>
+    <figcaption>Solid arrows show the forward pass, dashed arrows the training signals. <a href="img/architecture.png">Open full size</a></figcaption>
+  </figure>
+  <h3 class="mid">Inside the generator</h3>
   <div class="scales">
-    <div class="set">
-      <div class="keys" aria-hidden="true"><p class="k-ref">Real word</p><div class="k-block"><p style="top:18%">Scale 2</p><p style="top:51%">Scale 3</p><p style="top:86%" class="ours">All scales</p></div></div>
-      <figure style="--w:230"><img class="ref" src="img/scale-local-ref.png" width="370" height="92" alt="Reference word: fortunate"><img src="img/scale-local.png" width="230" height="392" alt="The word local at scale 2, scale 3 and after fusion"></figure>
-      <figure style="--w:310"><img class="ref" src="img/scale-feature-ref.png" width="225" height="92" alt="Reference word: formal"><img src="img/scale-feature.png" width="310" height="392" alt="The word feature at scale 2, scale 3 and after fusion"></figure>
-    </div>
-    <div class="set">
-      <div class="keys" aria-hidden="true"><p class="k-ref">Real word</p><div class="k-block"><p style="top:18%">Scale 2</p><p style="top:51%">Scale 3</p><p style="top:86%" class="ours">All scales</p></div></div>
-      <figure style="--w:358"><img class="ref" src="img/scale-transformer-ref.png" width="224" height="92" alt="Reference word: avenge"><img src="img/scale-transformer.png" width="358" height="392" alt="The word transformer at scale 2, scale 3 and after fusion"></figure>
-      <figure style="--w:300"><img class="ref" src="img/scale-attention-ref.png" width="172" height="92" alt="Reference word: idea"><img src="img/scale-attention.png" width="300" height="392" alt="The word attention at scale 2, scale 3 and after fusion"></figure>
-    </div>
+      <div class="set"><div class="keys" aria-hidden="true"><p>Real word</p><div><p style="top:18%">Scale 2</p><p style="top:51%">Scale 3</p><p style="top:86%" class="ours">All scales</p></div></div><figure style="--w:230"><img src="img/scale-local-ref.png" width="370" height="92" alt="Real handwriting: fortunate" class="ref"><img src="img/scale-local.png" width="230" height="392" alt="The word local at scale 2, scale 3 and with all scales combined"></figure><figure style="--w:310"><img src="img/scale-feature-ref.png" width="218" height="92" alt="Real handwriting: formal" class="ref"><img src="img/scale-feature.png" width="310" height="392" alt="The word feature at scale 2, scale 3 and with all scales combined"></figure></div>
+      <div class="set"><div class="keys" aria-hidden="true"><p>Real word</p><div><p style="top:18%">Scale 2</p><p style="top:51%">Scale 3</p><p style="top:86%" class="ours">All scales</p></div></div><figure style="--w:358"><img src="img/scale-transformer-ref.png" width="224" height="92" alt="Real handwriting: avenge" class="ref"><img src="img/scale-transformer.png" width="358" height="392" alt="The word transformer at scale 2, scale 3 and with all scales combined"></figure><figure style="--w:300"><img src="img/scale-attention-ref.png" width="172" height="92" alt="Real handwriting: idea" class="ref"><img src="img/scale-attention.png" width="300" height="392" alt="The word attention at scale 2, scale 3 and with all scales combined"></figure></div>
   </div>
-  <div class="row"><div class="body"><p class="note">Inside the generator: “local”, “feature”, “transformer” and “attention” take shape from coarse to fine. Red boxes mark strokes that later scales refine.</p></div></div>
+  <p class="cap">“local”, “feature”, “transformer” and “attention” take shape from coarse to fine. Red boxes mark strokes that later scales refine.</p>
 </section>
 
-<section class="compare">
-  <div class="row">
-    <h2>Side by side</h2>
-    <div class="body"><p class="prose">Every method gets the same reference word and the same target text.</p></div>
+<section class="wrap">
+  <h2>Side by side</h2>
+  <p class="text">Every method gets the same real word and the same target text. In a blind test, 30 people picked the sample that was easiest to read: they chose WriteViT 66.7% of the time on IAM and 73.3% on HANDS-VNOnDB.</p>
+  <div class="comps">
+      <figure class="comp">
+        <figcaption>English (IAM)</figcaption>
+        <div class="r ref"><p>Real word</p><img src="img/ref-future.png" width="413" height="100" alt="Real handwriting: memories" style="--w:413"></div>
+        <div class="r"><p>HWT</p><img src="img/iam-hwt.png" width="1163" height="112" alt="HWT: the future is written by hand"></div>
+        <div class="r"><p>VATr</p><img src="img/iam-vatr.png" width="1163" height="112" alt="VATr: the future is written by hand"></div>
+        <div class="r"><p>HiGAN</p><img src="img/iam-higan.png" width="1163" height="112" alt="HiGAN: the future is written by hand"></div>
+        <div class="r me"><p>WriteViT</p><img src="img/iam-writevit.png" width="1163" height="112" alt="WriteViT: the future is written by hand"></div>
+      </figure>
+      <figure class="comp">
+        <figcaption>Vietnamese (HANDS-VNOnDB)</figcaption>
+        <div class="r ref"><p>Real word</p><img src="img/ref-ngay.png" width="285" height="140" alt="Real handwriting: ngày" style="--w:285"></div>
+        <div class="r"><p>HWT</p><img src="img/vn-hwt.png" width="1160" height="112" alt="HWT: ngày mai trời lại sáng"></div>
+        <div class="r"><p>VATr</p><img src="img/vn-vatr.png" width="1160" height="112" alt="VATr: ngày mai trời lại sáng"></div>
+        <div class="r"><p>HiGAN</p><img src="img/vn-higan.png" width="1160" height="112" alt="HiGAN: ngày mai trời lại sáng"></div>
+        <div class="r me"><p>WriteViT</p><img src="img/vn-writevit.png" width="1160" height="112" alt="WriteViT: ngày mai trời lại sáng"></div>
+      </figure>
   </div>
-  <div class="row sample ref-row"><p class="label">One real word</p><div class="body"><img class="cw" style="--w:419" src="img/iam-ref.png" width="419" height="106" alt="Reference word: memories"></div></div>
-  <div class="row sample"><p class="label">HWT</p><div class="body"><img class="cw" src="img/iam-hwt.png" width="1163" height="124" alt="HWT: the future is written by hand"></div></div>
-  <div class="row sample"><p class="label">VATr</p><div class="body"><img class="cw" src="img/iam-vatr.png" width="1163" height="124" alt="VATr: the future is written by hand"></div></div>
-  <div class="row sample"><p class="label">HiGAN</p><div class="body"><img class="cw" src="img/iam-higan.png" width="1163" height="124" alt="HiGAN: the future is written by hand"></div></div>
-  <div class="row sample"><p class="label ours">WriteViT</p><div class="body"><img class="cw" src="img/iam-writevit.png" width="1163" height="124" alt="WriteViT: the future is written by hand"></div></div>
-
-  <div class="row sample ref-row second"><p class="label">One real word</p><div class="body"><img class="cw" style="--w:291" src="img/vn-ref.png" width="291" height="146" alt="Reference word: ngày"></div></div>
-  <div class="row sample"><p class="label">HWT</p><div class="body"><img class="cw" src="img/vn-hwt.png" width="1160" height="124" alt="HWT: ngày mai trời lại sáng"></div></div>
-  <div class="row sample"><p class="label">VATr</p><div class="body"><img class="cw" src="img/vn-vatr.png" width="1160" height="124" alt="VATr: ngày mai trời lại sáng"></div></div>
-  <div class="row sample"><p class="label">HiGAN</p><div class="body"><img class="cw" src="img/vn-higan.png" width="1160" height="124" alt="HiGAN: ngày mai trời lại sáng"></div></div>
-  <div class="row sample"><p class="label ours">WriteViT</p><div class="body"><img class="cw" src="img/vn-writevit.png" width="1160" height="124" alt="WriteViT: ngày mai trời lại sáng"></div></div>
-  <div class="row"><div class="body"><p class="prose after">In a blind test, 30 people picked the sample that was easiest to read. They chose WriteViT 66.7% of the time on IAM and 73.3% on HANDS-VNOnDB.</p></div></div>
 </section>
 
-<section class="row">
-  <h2>During training</h2>
-  <div class="body">
-    <p class="prose">WriteViT already produces recognizable Vietnamese at 30,000 iterations, when HWT does not. Its style encoder is trained first and then frozen, so the generator only has to learn to write.</p>
-    <fieldset class="steps">
-      <legend>Iterations</legend>
-      <label><input type="radio" name="step" value="30k" checked><span>30k</span></label>
-      <label><input type="radio" name="step" value="100k"><span>100k</span></label>
-      <label><input type="radio" name="step" value="200k"><span>200k</span></label>
-    </fieldset>
+<section class="wrap">
+  <h2>Readable earlier in training</h2>
+  <p class="text">WriteViT already produces recognizable Vietnamese at 30,000 iterations, when HWT does not. Its style encoder is trained first and then frozen, so the generator only has to learn to write.</p>
+  <fieldset class="steps">
+    <legend>Training iterations</legend>
+    <label><input type="radio" name="step" value="30k" checked><span>30k</span></label>
+    <label><input type="radio" name="step" value="100k"><span>100k</span></label>
+    <label><input type="radio" name="step" value="200k"><span>200k</span></label>
+  </fieldset>
     <div class="pair" data-step="30k">
-      <figure><figcaption>HWT</figcaption><img src="img/train-hwt-30k.png" width="516" height="288" alt="HWT output after 30,000 iterations: strokes that do not form words"></figure>
-      <figure><figcaption class="ours">WriteViT</figcaption><img src="img/train-writevit-30k.png" width="530" height="288" alt="WriteViT output after 30,000 iterations: a recognizable Vietnamese paragraph"></figure>
+      <figure><figcaption>HWT</figcaption><img src="img/train-hwt-30k.png" width="506" height="288" alt="HWT output after 30,000 iterations: strokes that do not form words"></figure>
+      <figure><figcaption class="ours">WriteViT</figcaption><img src="img/train-writevit-30k.png" width="522" height="288" alt="WriteViT output after 30,000 iterations: a recognizable Vietnamese paragraph"></figure>
     </div>
     <div class="pair" data-step="100k" hidden>
-      <figure><figcaption>HWT</figcaption><img src="img/train-hwt-100k.png" width="516" height="288" alt="HWT output after 100,000 iterations: repeated marks, not readable"></figure>
-      <figure><figcaption class="ours">WriteViT</figcaption><img src="img/train-writevit-100k.png" width="530" height="288" alt="WriteViT output after 100,000 iterations: clearer letters and spacing"></figure>
+      <figure><figcaption>HWT</figcaption><img src="img/train-hwt-100k.png" width="506" height="288" alt="HWT output after 100,000 iterations: repeated marks, not readable"></figure>
+      <figure><figcaption class="ours">WriteViT</figcaption><img src="img/train-writevit-100k.png" width="522" height="288" alt="WriteViT output after 100,000 iterations: clearer letters and spacing"></figure>
     </div>
     <div class="pair" data-step="200k" hidden>
-      <figure><figcaption>HWT</figcaption><img src="img/train-hwt-200k.png" width="516" height="288" alt="HWT output after 200,000 iterations: plausible words with broken strokes"></figure>
-      <figure><figcaption class="ours">WriteViT</figcaption><img src="img/train-writevit-200k.png" width="530" height="288" alt="WriteViT output after 200,000 iterations: legible Vietnamese paragraph"></figure>
+      <figure><figcaption>HWT</figcaption><img src="img/train-hwt-200k.png" width="506" height="288" alt="HWT output after 200,000 iterations: plausible words with broken strokes"></figure>
+      <figure><figcaption class="ours">WriteViT</figcaption><img src="img/train-writevit-200k.png" width="522" height="288" alt="WriteViT output after 200,000 iterations: a legible Vietnamese paragraph"></figure>
     </div>
-  </div>
 </section>
 
-<section class="row">
+<section class="wrap">
   <h2>Results</h2>
-  <div class="body">
-    <div class="scroll" tabindex="0" role="region" aria-label="Results table, scrolls sideways on small screens">
-      <table>
+  <div class="scroll tbl" tabindex="0" role="region" aria-label="Results table, scrolls sideways on small screens">
+<table>
         <thead>
           <tr><td></td><th scope="colgroup" colspan="3" class="group">Image quality (FID)</th><th scope="col">Recognition</th><th scope="col">Model size</th><th scope="col">Time per sample</th></tr>
           <tr class="sub"><th scope="col">Method</th><th scope="col">IAM</th><th scope="col">CVL</th><th scope="col">HANDS-<wbr>VNOnDB</th><th scope="col">WER on IAM</th><th scope="col">MB</th><th scope="col">ms</th></tr>
@@ -176,24 +186,23 @@
           <tr><th scope="row">ScrabbleGAN</th><td></td><td></td><td>19.23</td><td></td><td>81.8</td><td></td></tr>
         </tbody>
       </table>
-    </div>
-    <p class="note">Lower is better in every column, and bold marks the lowest. Empty cells were not measured in the paper. WER is the word error rate of a recognizer trained on 5,000 real images plus 25,000 generated ones; with the real images alone it is 12.25.</p>
   </div>
+  <p class="cap">Lower is better in every column, and bold marks the lowest. Empty cells were not measured in the paper. WER is the word error rate of a recognizer trained on 5,000 real images plus 25,000 generated ones; with the real images alone it is 12.25.</p>
 </section>
 
-<section class="row">
+<section class="wrap">
   <h2>Limits</h2>
-  <div class="body prose">
-    <p>On words never seen in training, HWT and VATr reach a slightly lower FID: 26.47 against 27.56 for known writers, and 29.50 against 30.87 for new ones.</p>
-    <p>Rare accented characters can still come out with misplaced or distorted marks.</p>
-    <p>WriteViT draws one word at a time. The sentences on this page are generated words placed next to each other.</p>
-  </div>
+  <ul class="text limits">
+    <li>On words never seen in training, HWT and VATr reach a slightly lower FID: 26.47 against 27.56 for known writers, and 29.50 against 30.87 for new ones.</li>
+    <li>Rare accented characters can still come out with misplaced or distorted marks.</li>
+    <li>WriteViT draws one word at a time. The sentences on this page are generated words placed next to each other.</li>
+  </ul>
 </section>
 
-<section class="row cite" id="cite">
+<section class="wrap cite" id="cite">
   <h2>Cite this paper</h2>
-  <div class="body">
-    <p class="prose">Nam, D. H., Khoa, H. T. D., &amp; Duy, V. N. L. (2027). WriteViT: Handwritten text generation with vision transformer. <em>Expert Systems with Applications</em>, <em>332</em>, Article 133742. <a href="https://doi.org/10.1016/j.eswa.2026.133742">https://doi.org/10.1016/j.eswa.2026.133742</a></p>
+  <p class="text">Nam, D. H., Khoa, H. T. D., &amp; Duy, V. N. L. (2027). WriteViT: Handwritten text generation with vision transformer. <em>Expert Systems with Applications</em>, <em>332</em>, Article 133742. <a href="https://doi.org/10.1016/j.eswa.2026.133742">https://doi.org/10.1016/j.eswa.2026.133742</a></p>
+  <div class="bib">
     <pre tabindex="0" id="bib">@article{nam2027writevit,
   title   = {{WriteViT}: Handwritten text generation with vision transformer},
   author  = {Nam, Dang Hoai and Khoa, Huynh Tong Dang and Duy, Vo Nguyen Le},
@@ -203,17 +212,16 @@
   year    = {2027},
   doi     = {10.1016/j.eswa.2026.133742}
 }</pre>
-    <button type="button" id="copy">Copy BibTeX</button><span id="copied" role="status"></span>
+    <p><button type="button" id="copy">Copy BibTeX</button><span id="copied" role="status"></span></p>
   </div>
 </section>
 
 </main>
 
-<footer class="row">
-  <div class="body"><p class="note">Supported by the VNUHCM-University of Information Technology’s Scientific Research Support Fund. The code builds on <a href="https://github.com/ankanbhunia/Handwriting-Transformers">Handwriting Transformers</a> and is released under the MIT License.</p></div>
+<footer class="wrap">
+  <p>Supported by the VNUHCM-University of Information Technology’s Scientific Research Support Fund. The code builds on <a href="https://github.com/ankanbhunia/Handwriting-Transformers">Handwriting Transformers</a> and is released under the MIT License.</p>
 </footer>
 
-</div>
 <script>
 function showStep() {
   var step = document.querySelector('input[name=step]:checked').value;
